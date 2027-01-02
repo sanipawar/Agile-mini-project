@@ -1,12 +1,12 @@
-# Agile-mini-project
+# Student-Task-management-System
 1. Sunny pawar
 2. yash pawar
 3. Rupali shewale
+4. Harshada patil
+5. Monika shewale
 
 ## Project Description
-This Project is developed as part of agile Software practicle.
-
-This Project amis to develop a user -friendly appliction using Agile methodology.
+Develop a website that allows students to manage their academic task, track assignments, set deadlines and monitor task completion.
 
 ## Tools & Technologies
 - HTML
